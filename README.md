@@ -52,3 +52,7 @@ sitemap.xml   — sitemap
 ## License
 
 Content and design by SEON.
+
+## Tori privacy policy
+
+`/tori/privacy/` contains the English and Korean privacy policy for the current Where’s Tori? testing version. It reuses the company stylesheet and contact address. This is a product policy page, not a separate promotional site. Review it against the shipped app before merging: main automatically deploys through GitHub Pages. Only register the URL in AdMob after the deployed HTTPS page is verified.
